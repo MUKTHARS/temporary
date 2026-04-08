@@ -1,0 +1,430 @@
+# Dependency directories
+node_modules/
+/jspm_packages/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+
+# nyc test coverage
+.nyc_output
+
+# Dependency directories
+node_modules/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# Next.js build output
+.next
+
+# Nuxt.js build / generate output
+.nuxt
+dist
+
+# Gatsby files
+.cache/
+public
+
+# Storybook build outputs
+.out
+.storybook-out
+
+# Temporary folders
+tmp/
+temp/
+
+# Mac OS specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Windows specific files
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux specific files
+.directory
+
+# IDE specific files
+.vscode/
+.idea/
+*.sublime-*
+.project
+.classpath
+.settings/
+*.iml
+
+# React / Frontend specific
+/frontend/build/
+/frontend/dist/
+/frontend/.env
+/frontend/.env.local
+
+# Backend specific
+/backend/node_modules/
+/backend/.env
+/backend/dist/
+/backend/uploads/
+/backend/temp/
+/backend/logs/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# PostgreSQL specific
+*.pgdata/
+postgres-data/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Certificate files
+*.pem
+*.crt
+*.key
+
+# Secret files
+*.secret
+*.key
+*.p8
+*.p12
+
+# Debug files
+*.log
+*.cache
+*.tmp
+
+# Testing
+/coverage/
+*.test.js
+*.spec.js
+/__tests__/__snapshots__/
+
+# Package locks (optional - include if you want to track them)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint
+.eslintcache
+
+# Prettier
+.prettiercache
+
+# Stylelint
+.stylelintcache
+
+# dotenv environment variables file
+.env
+.env.development
+.env.test
+.env.production
+
+# parcel-bundler
+.parcel-cache
+
+# next.js
+.next
+out
+
+# nuxt.js
+.nuxt
+dist
+
+# vuepress
+.vuepress/dist
+
+# serverless
+.serverless
+
+# FuseBox
+.fusebox/
+
+# DynamoDB Local
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Temporary folders created by React Native
+.tmp/
+
+# React Native
+*.hprof
+
+# Bundle artifact
+*.jsbundle
+
+# Android/Java
+*.class
+
+# Generated files
+**/*.generated.*
+
+# Webpack
+/webpack-stats.json
+
+# Debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Visual Studio Code
+.history/
+*.code-workspace
+
+# IntelliJ IDEA
+*.idea/
+*.iws
+*.iml
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.~*
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon
+
+# Thumbnails
+._*
+
+# Files that might appear on external disk
+.Spotlight-V100
+.Trashes
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Django specific
+*.log
+*.pot
+*.pyc
+local_settings.py
+db.sqlite3
+media/
+
+# Flask specific
+instance/
+.webassets-cache
+
+# Scrapy specific
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# celery
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Database migrations
+alembic/
+
+# Redis
+dump.rdb
+
+# MongoDB
+*.lock
+
+# Docker
+*.pid
+docker-compose.override.yml
+
+# Kubernetes
+*.secret.yaml
+*.secret.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Ansible
+*.retry
+
+# Vagrant
+.vagrant/
+
+# Packer
+*.log
+
+# Service files
+*.service
+
+# SSH keys
+*.pem
+*.key
+*.ppk
+
+# GPG keys
+*.gpg
+*.asc
+
+# TLS certificates
+*.crt
+*.csr
+
+# Database credentials
+.pgpass
+.my.cnf
+
+# Cloud provider credentials
+.aws/
+.gcloud/
+.azure/
+.terraform/
+
+# Project specific
+*.local.json
+*.local.config.js
+*.local.scss
+
+# TFM specific
+/backend/uploads/products/
+/backend/temp/
+/frontend/public/uploads/
+*.session.sql
+*.backup.sql
