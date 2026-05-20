@@ -54,7 +54,7 @@ const AdminDashboard = () => {
         { title: 'Total Products', value: stats.totalProducts, icon: FaBox, color: 'bg-blue-500', change: '+12%' },
         { title: 'Total Orders', value: stats.totalOrders, icon: FaShoppingCart, color: 'bg-green-500', change: '+8%' },
         { title: 'Total Users', value: stats.totalUsers, icon: FaUsers, color: 'bg-purple-500', change: '+5%' },
-        { title: 'Revenue', value: `$${stats.totalRevenue}`, icon: FaDollarSign, color: 'bg-yellow-500', change: '+15%' }
+        { title: 'Revenue', value: `£${stats.totalRevenue}`, icon: FaDollarSign, color: 'bg-yellow-500', change: '+15%' }
     ];
 
     return (
@@ -146,7 +146,7 @@ const AdminDashboard = () => {
                                     <div key={product.id} className="flex items-center justify-between border-b pb-3">
                                         <div>
                                             <p className="font-medium text-gray-800">{product.name}</p>
-                                            <p className="text-sm text-gray-500">${product.price}</p>
+                                            <p className="text-sm text-gray-500">£{product.price}</p>
                                         </div>
                                         <span className="text-xs bg-green-100 text-green-600 px-2 py-1 rounded">
                                             In Stock
@@ -181,7 +181,7 @@ const AdminDashboard = () => {
                                 <tr>
                                     <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">#12345</td>
                                     <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">John Doe</td>
-                                    <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">$129.99</td>
+                                    <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">£129.99</td>
                                     <td className="px-6 py-4 whitespace-nowrap">
                                         <span className="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800">
                                             Delivered
@@ -192,7 +192,7 @@ const AdminDashboard = () => {
                                 <tr>
                                     <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">#12344</td>
                                     <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">Jane Smith</td>
-                                    <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">$79.99</td>
+                                    <td className="px-6 py-4 whitespace-nowrap text-sm text-gray-900">£79.99</td>
                                     <td className="px-6 py-4 whitespace-nowrap">
                                         <span className="px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-yellow-100 text-yellow-800">
                                             Processing

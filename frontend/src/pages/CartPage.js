@@ -263,7 +263,7 @@ const CartPage = () => {
                                                                 {item.name}
                                                             </Link>
                                                             <p className="text-sm text-gray-500 mt-1">{item.category}</p>
-                                                            <p className="text-lg font-bold text-purple-600 mt-2">${item.price}</p>
+                                                            <p className="text-lg font-bold text-purple-600 mt-2">£{item.price}</p>
                                                         </div>
                                                         <div className="flex flex-col items-end gap-3">
                                                             <div className="flex items-center gap-2">
@@ -311,26 +311,26 @@ const CartPage = () => {
                                     <div className="space-y-3 mb-4">
                                         <div className="flex justify-between">
                                             <span className="text-gray-600">Subtotal</span>
-                                            <span className="font-semibold">${subtotal.toFixed(2)}</span>
+                                            <span className="font-semibold">£{subtotal.toFixed(2)}</span>
                                         </div>
                                         <div className="flex justify-between">
                                             <span className="text-gray-600">Shipping</span>
-                                            <span className="font-semibold">{shipping === 0 ? 'Free' : `$${shipping.toFixed(2)}`}</span>
+                                            <span className="font-semibold">{shipping === 0 ? 'Free' : `$£{shipping.toFixed(2)}`}</span>
                                         </div>
                                         <div className="flex justify-between">
                                             <span className="text-gray-600">Tax (10%)</span>
-                                            <span className="font-semibold">${tax.toFixed(2)}</span>
+                                            <span className="font-semibold">£{tax.toFixed(2)}</span>
                                         </div>
                                         {promoApplied && (
                                             <div className="flex justify-between text-green-600">
                                                 <span>Discount (10%)</span>
-                                                <span>-${discount.toFixed(2)}</span>
+                                                <span>-£{discount.toFixed(2)}</span>
                                             </div>
                                         )}
                                         <div className="border-t pt-3 mt-3">
                                             <div className="flex justify-between">
                                                 <span className="text-lg font-bold text-gray-800">Total</span>
-                                                <span className="text-2xl font-bold text-purple-600">${total.toFixed(2)}</span>
+                                                <span className="text-2xl font-bold text-purple-600">£{total.toFixed(2)}</span>
                                             </div>
                                         </div>
                                     </div>
@@ -512,26 +512,26 @@ const CartPage = () => {
                                 <div className="space-y-1 text-sm">
                                     <div className="flex justify-between">
                                         <span>Subtotal:</span>
-                                        <span>${subtotal.toFixed(2)}</span>
+                                        <span>£{subtotal.toFixed(2)}</span>
                                     </div>
                                     <div className="flex justify-between">
                                         <span>Shipping:</span>
-                                        <span>{shipping === 0 ? 'Free' : `$${shipping.toFixed(2)}`}</span>
+                                        <span>{shipping === 0 ? 'Free' : `$£{shipping.toFixed(2)}`}</span>
                                     </div>
                                     <div className="flex justify-between">
                                         <span>Tax:</span>
-                                        <span>${tax.toFixed(2)}</span>
+                                        <span>£{tax.toFixed(2)}</span>
                                     </div>
                                     {promoApplied && (
                                         <div className="flex justify-between text-green-600">
                                             <span>Discount:</span>
-                                            <span>-${discount.toFixed(2)}</span>
+                                            <span>-£{discount.toFixed(2)}</span>
                                         </div>
                                     )}
                                     <div className="border-t pt-2 mt-2">
                                         <div className="flex justify-between font-bold">
                                             <span>Total:</span>
-                                            <span className="text-purple-600">${total.toFixed(2)}</span>
+                                            <span className="text-purple-600">£{total.toFixed(2)}</span>
                                         </div>
                                     </div>
                                 </div>
@@ -640,7 +640,7 @@ const CartPage = () => {
                                         type="submit"
                                         className="flex-1 bg-gradient-to-r from-purple-600 to-pink-600 text-white py-2 rounded-lg font-semibold hover:shadow-lg transition"
                                     >
-                                        Place Order (${total.toFixed(2)})
+                                        Place Order (£{total.toFixed(2)})
                                     </button>
                                 </div>
                             </form>

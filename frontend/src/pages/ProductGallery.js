@@ -180,7 +180,7 @@ const ProductGallery = () => {
                     {/* Price Filter */}
                     <div className={`mt-4 pt-4 border-t ${showFilters ? 'block' : 'hidden lg:block'}`}>
                         <label className="block text-sm font-medium text-gray-700 mb-2">
-                            Price Range: ${priceRange.min} - ${priceRange.max}
+                            Price Range: £{priceRange.min} - £{priceRange.max}
                         </label>
                         <div className="flex gap-4">
                             <input

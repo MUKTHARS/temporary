@@ -81,7 +81,7 @@ const HomePage = () => {
     ];
 
     const benefits = [
-        { icon: FaTruck, title: "Free Shipping", desc: "On orders over $50", color: "blue" },
+        { icon: FaTruck, title: "Free Shipping", desc: "On orders over £50", color: "blue" },
         { icon: FaShieldAlt, title: "2-Year Warranty", desc: "On all products", color: "green" },
         { icon: FaUndo, title: "Easy Returns", desc: "30-day return policy", color: "purple" },
         { icon: FaGift, title: "Gift Wrapping", desc: "Free gift wrap available", color: "pink" }
@@ -296,7 +296,7 @@ const HomePage = () => {
                                             </p>
                                             <div className="flex items-center justify-between">
                                                 <span className="text-2xl font-bold text-purple-600">
-                                                    ${product.price}
+                                                    £{product.price}
                                                 </span>
                                                 <div className="flex items-center gap-1 text-yellow-400">
                                                     <FaStar />
@@ -385,7 +385,7 @@ const HomePage = () => {
                                             </h3>
                                             <div className="flex items-center justify-between">
                                                 <span className="text-xl font-bold text-purple-600">
-                                                    ${product.price}
+                                                    £{product.price}
                                                 </span>
                                                 <span className="text-sm text-green-600">New</span>
                                             </div>

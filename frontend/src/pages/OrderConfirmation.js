@@ -89,7 +89,7 @@ const OrderConfirmation = () => {
                                             <p className="font-semibold text-gray-800">{item.name}</p>
                                             <p className="text-sm text-gray-500">Quantity: {item.quantity}</p>
                                         </div>
-                                        <p className="font-semibold text-gray-800">${(item.price * item.quantity).toFixed(2)}</p>
+                                        <p className="font-semibold text-gray-800">£{(item.price * item.quantity).toFixed(2)}</p>
                                     </div>
                                 ))}
                             </div>
@@ -98,26 +98,26 @@ const OrderConfirmation = () => {
                                 <div className="space-y-2">
                                     <div className="flex justify-between">
                                         <span>Subtotal:</span>
-                                        <span>${order.subtotal.toFixed(2)}</span>
+                                        <span>£{order.subtotal.toFixed(2)}</span>
                                     </div>
                                     <div className="flex justify-between">
                                         <span>Shipping:</span>
-                                        <span>{order.shipping === 0 ? 'Free' : `$${order.shipping.toFixed(2)}`}</span>
+                                        <span>{order.shipping === 0 ? 'Free' : `$£{order.shipping.toFixed(2)}`}</span>
                                     </div>
                                     <div className="flex justify-between">
                                         <span>Tax:</span>
-                                        <span>${order.tax.toFixed(2)}</span>
+                                        <span>£{order.tax.toFixed(2)}</span>
                                     </div>
                                     {order.discount > 0 && (
                                         <div className="flex justify-between text-green-600">
                                             <span>Discount:</span>
-                                            <span>-${order.discount.toFixed(2)}</span>
+                                            <span>-£{order.discount.toFixed(2)}</span>
                                         </div>
                                     )}
                                     <div className="border-t pt-2 mt-2">
                                         <div className="flex justify-between text-lg font-bold">
                                             <span>Total:</span>
-                                            <span className="text-purple-600">${order.total.toFixed(2)}</span>
+                                            <span className="text-purple-600">£{order.total.toFixed(2)}</span>
                                         </div>
                                     </div>
                                 </div>
