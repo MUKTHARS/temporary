@@ -92,7 +92,7 @@ const CartPage = () => {
 
     // Calculate totals
     const subtotal = cartItems.reduce((sum, item) => sum + (item.price * item.quantity), 0);
-    const shipping = subtotal > 50 ? 0 : 5.99;
+    const shipping = 0;
     const tax = subtotal * 0.1; // 10% tax
     const discount = promoApplied ? subtotal * 0.1 : 0; // 10% discount
     const total = subtotal + shipping + tax - discount;
@@ -313,10 +313,10 @@ const CartPage = () => {
                                             <span className="text-gray-600">Subtotal</span>
                                             <span className="font-semibold">£{subtotal.toFixed(2)}</span>
                                         </div>
-                                        <div className="flex justify-between">
+                                        {/* <div className="flex justify-between">
                                             <span className="text-gray-600">Shipping</span>
-                                            <span className="font-semibold">{shipping === 0 ? 'Free' : `$£{shipping.toFixed(2)}`}</span>
-                                        </div>
+                                            <span className="font-semibold">{shipping === 0 ? 'Free' : `£{shipping.toFixed(2)}`}</span>
+                                        </div> */}
                                         <div className="flex justify-between">
                                             <span className="text-gray-600">Tax (10%)</span>
                                             <span className="font-semibold">£{tax.toFixed(2)}</span>
@@ -514,10 +514,10 @@ const CartPage = () => {
                                         <span>Subtotal:</span>
                                         <span>£{subtotal.toFixed(2)}</span>
                                     </div>
-                                    <div className="flex justify-between">
+                                    {/* <div className="flex justify-between">
                                         <span>Shipping:</span>
-                                        <span>{shipping === 0 ? 'Free' : `$£{shipping.toFixed(2)}`}</span>
-                                    </div>
+                                        <span>{shipping === 0 ? 'Free' : `£{shipping.toFixed(2)}`}</span>
+                                    </div> */}
                                     <div className="flex justify-between">
                                         <span>Tax:</span>
                                         <span>£{tax.toFixed(2)}</span>

@@ -100,10 +100,10 @@ const OrderConfirmation = () => {
                                         <span>Subtotal:</span>
                                         <span>£{order.subtotal.toFixed(2)}</span>
                                     </div>
-                                    <div className="flex justify-between">
+                                    {/* <div className="flex justify-between">
                                         <span>Shipping:</span>
-                                        <span>{order.shipping === 0 ? 'Free' : `$£{order.shipping.toFixed(2)}`}</span>
-                                    </div>
+                                        <span>{order.shipping === 0 ? 'Free' : `£{order.shipping.toFixed(2)}`}</span>
+                                    </div> */}
                                     <div className="flex justify-between">
                                         <span>Tax:</span>
                                         <span>£{order.tax.toFixed(2)}</span>
