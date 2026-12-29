@@ -54,7 +54,7 @@ const ProductCard = ({ product, viewMode = 'grid' }) => {
                         <p className="text-gray-600 mb-4 line-clamp-2">{product.description}</p>
                         <div className="flex items-center justify-between">
                             <div>
-                                <span className="text-2xl font-bold text-purple-600">${product.price}</span>
+                                <span className="text-2xl font-bold text-purple-600">£{product.price}</span>
                                 {product.stock_quantity > 0 ? (
                                     <span className="ml-2 text-sm text-green-600">In Stock</span>
                                 ) : (
@@ -146,7 +146,7 @@ const ProductCard = ({ product, viewMode = 'grid' }) => {
                     
                     <div className="flex items-center justify-between">
                         <span className="text-2xl font-bold text-purple-600">
-                            ${product.price}
+                            £{product.price}
                         </span>
                         {product.stock_quantity > 0 ? (
                             <span className="text-xs text-green-600 bg-green-50 px-2 py-1 rounded">In Stock</span>

@@ -157,10 +157,10 @@ const addToCart = () => {
 
                             <div className="mb-6">
                                 <div className="text-3xl md:text-4xl font-bold text-purple-600 mb-2">
-                                    ${product.price}
+                                    £{product.price}
                                 </div>
                                 {product.old_price && (
-                                    <div className="text-gray-400 line-through">${product.old_price}</div>
+                                    <div className="text-gray-400 line-through">£{product.old_price}</div>
                                 )}
                             </div>
 
@@ -231,7 +231,7 @@ const addToCart = () => {
                                     <FaTruck className="text-purple-600 text-xl" />
                                     <div>
                                         <p className="font-semibold text-gray-800">Free Shipping</p>
-                                        <p className="text-sm text-gray-600">On orders over $50</p>
+                                        <p className="text-sm text-gray-600">On orders over £50</p>
                                     </div>
                                 </div>
                                 <div className="flex items-center gap-3">
